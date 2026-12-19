@@ -11,7 +11,7 @@ st.set_page_config(page_title="Teaching Assistant", page_icon="🎓", layout="ce
 
 INDEX_PATH = "faiss.index"
 CHUNKS_PATH = "chunks.json"
-MODEL_NAME = "gemini-2.0-flash"  # change to gemini-2.5-flash if not found
+MODEL_NAME = "gemini-2.5-flash" 
 
 
 def get_secret(name, default=None):
